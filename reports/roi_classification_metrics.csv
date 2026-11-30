@@ -1,0 +1,8 @@
+model,dataset,accuracy,precision,recall,flag_rate,false_success,missed_success
+Baseline: always success,validation,0.578,0.578,1.0,1.0,315,0
+Logistic regression (threshold 0.50),validation,0.589,0.632,0.694,0.636,175,132
+Logistic regression (threshold 0.70),validation,0.594,0.658,0.62,0.545,139,164
+Decision tree (max_depth=3),validation,0.62,0.611,0.944,0.894,260,24
+Logistic regression - fewer features (.50),validation,0.566,0.598,0.762,0.736,221,103
+Logistic regression - fewer features (.70),validation,0.45,0.633,0.116,0.106,29,382
+Decision tree - fewer features,validation,0.606,0.601,0.954,0.918,274,20

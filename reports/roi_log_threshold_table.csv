@@ -1,0 +1,11 @@
+model,dataset,accuracy,precision,recall,flag_rate,false_success,missed_success,threshold
+"Logistic, threshold 0.20",validation,0.6,0.618,0.808,0.756,216,83,0.2
+"Logistic, threshold 0.25",validation,0.594,0.617,0.785,0.735,210,93,0.25
+"Logistic, threshold 0.30",validation,0.586,0.616,0.757,0.711,204,105,0.3
+"Logistic, threshold 0.35",validation,0.589,0.621,0.743,0.692,196,111,0.35
+"Logistic, threshold 0.40",validation,0.582,0.619,0.722,0.675,192,120,0.4
+"Logistic, threshold 0.45",validation,0.588,0.627,0.708,0.653,182,126,0.45
+"Logistic, threshold 0.50",validation,0.589,0.632,0.694,0.636,175,132,0.5
+"Logistic, threshold 0.60",validation,0.585,0.638,0.653,0.592,160,150,0.6
+"Logistic, threshold 0.70",validation,0.594,0.658,0.62,0.545,139,164,0.7
+"Logistic, threshold 0.80",validation,0.598,0.684,0.567,0.479,113,187,0.8
