@@ -1,83 +1,60 @@
 # BAN 6003 Final Project Option 1: Movies and Audience Ratings
 
 **BAN 6003: Data Management and Analytics Integration**  
-**Final Project GitHub Template**
+**Predicting Movie Success to Guide Content Strategy**  
+**Matthew Flores, December 2026**
 
-This repository contains the project starter notebook, curated data files, environment files, and output folders for the Movies final project option.
-
-Detailed project instructions, milestone requirements, due dates, rubric, report guide, and presentation guide are provided in Canvas/LMS.
+This repository contains my final project for the Movies option: the final report notebook, milestone notebooks, curated data files, the final ABT, the data dictionary, and model outputs.
 
 ## Start Here
 
 Open:
 
 ```bash
-notebooks/movies_project_starter.ipynb
+notebooks/Movies_Final_Project.ipynb
 ```
 
-The notebook includes starter sections for:
+An HTML copy of the report is in:
 
-- loading the data
-- basic data profiling
-- Milestone 1
-- Milestone 2
-- Milestone 3
-- final interpretation, ethics, and recommendations
+```bash
+reports/Movies_Final_Project.html
+```
 
-The starter notebook is not a finished project. Replace placeholders, add your own code, explain your decisions, and build your own final report.
+The final notebook includes all 12 report sections:
+
+- business problem and analytical question
+- data sources, profiling, cleaning and transformation
+- integration, SQL validation and ABT construction
+- data dictionary and final ABT checks
+- modeling, results and business interpretation
+- limitations, ethics, recommendations and AI use disclosure
+
+The milestone notebooks (`Milestone_1.ipynb`, `Milestone_2.ipynb`, `Milestone_3.ipynb`) show the work that built up to the final report.
 
 ## Data
 
 The curated CSV files are in:
 
 ```bash
-data/
+data/raw/
 ```
-
-This option uses movie metadata, user ratings, links, credits, and keywords. A common final ABT is one row per movie.
-
-Important: `ratings.csv` is rating-event-level, not movie-level. Aggregate ratings by `movieId` before merging ratings into a movie-level ABT.
 
 See `data/README.md` for row meaning, expected keys, and join guidance for each file.
 
 ## Working Environment
 
-Recommended path:
-
-1. Create your own repository from this template.
-2. Open the repository in GitHub Codespaces.
-3. Wait for dependencies to install automatically.
-4. Open the starter notebook.
-5. Run cells from top to bottom.
-
 Local path:
 
 ```bash
-conda activate base
 python -m pip install -r requirements.txt
 code .
 ```
 
-## Expected Repository Organization
+Open the final notebook and run cells from top to bottom.
 
-Use the existing folders:
+## Repository Organization
 
-- `notebooks/`: your project notebook
+- `notebooks/`: final report and milestone notebooks
 - `data/`: provided data files
-- `outputs/`: final ABT, data dictionary, model metrics, or exported outputs
-- `reports/`: HTML report or other final report files
-
-## Final Submission
-
-Submit your GitHub repository link through Canvas.
-
-Your final repository should include:
-
-- final notebook `.ipynb`
-- HTML report exported from the notebook
-- final ABT, if required
-- data dictionary
-- model metrics or structured analysis outputs
-- presentation or recording, according to Canvas instructions
-
-If your repository is private, make sure the instructor has access before submitting the link.
+- `outputs/`: final ABT (`movies_final_abt.csv`), data dictionary (`movies_data_dictionary.csv`), cleaning log, and processed tables
+- `reports/`: HTML report, model metrics, threshold chart, and presentation slides
